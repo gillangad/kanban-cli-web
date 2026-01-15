@@ -1,0 +1,98 @@
+{
+  "columns": [
+    {
+      "id": "col_todo",
+      "name": "To Do",
+      "order": 0
+    },
+    {
+      "id": "col_inprogress",
+      "name": "In Progress",
+      "order": 1
+    },
+    {
+      "id": "col_done",
+      "name": "Done",
+      "order": 2
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task_1768491118364_5qzvxpd35",
+      "columnId": "col_inprogress",
+      "title": "Implement authentication",
+      "description": "",
+      "priority": "medium",
+      "dueDate": null,
+      "order": 1,
+      "createdAt": "2026-01-15T15:31:58.364Z",
+      "updatedAt": "2026-01-15T17:12:12.662Z"
+    },
+    {
+      "id": "task_1768497104939_15goia8gq",
+      "columnId": "col_inprogress",
+      "title": "ag",
+      "description": "",
+      "priority": "medium",
+      "dueDate": null,
+      "order": 0,
+      "createdAt": "2026-01-15T17:11:44.939Z",
+      "updatedAt": "2026-01-15T17:12:11.227Z"
+    },
+    {
+      "id": "task_1768498068487_dw8ag2fad",
+      "columnId": "col_todo",
+      "title": "Test real-time update",
+      "description": "",
+      "priority": "medium",
+      "dueDate": null,
+      "order": 0,
+      "createdAt": "2026-01-15T17:27:48.487Z",
+      "updatedAt": "2026-01-15T17:27:48.487Z"
+    },
+    {
+      "id": "task_1768498089291_ob2clzpjv",
+      "columnId": "col_todo",
+      "title": "Another test task",
+      "description": "",
+      "priority": "medium",
+      "dueDate": null,
+      "order": 1,
+      "createdAt": "2026-01-15T17:28:09.291Z",
+      "updatedAt": "2026-01-15T17:28:09.291Z"
+    },
+    {
+      "id": "task_1768498460177_sm4r8ehga",
+      "columnId": "col_todo",
+      "title": "Real-time test task",
+      "description": "",
+      "priority": "medium",
+      "dueDate": null,
+      "order": 2,
+      "createdAt": "2026-01-15T17:34:20.176Z",
+      "updatedAt": "2026-01-15T17:34:20.176Z"
+    },
+    {
+      "id": "task_1768498492575_yzfgbkeou",
+      "columnId": "col_todo",
+      "title": "API test task",
+      "description": "",
+      "priority": "medium",
+      "dueDate": null,
+      "order": 3,
+      "createdAt": "2026-01-15T17:34:52.575Z",
+      "updatedAt": "2026-01-15T17:34:52.575Z"
+    },
+    {
+      "id": "task_1768498568082_ev3fqzjlk",
+      "columnId": "col_todo",
+      "title": "WebSocket test task",
+      "description": "",
+      "priority": "medium",
+      "dueDate": null,
+      "order": 4,
+      "createdAt": "2026-01-15T17:36:08.082Z",
+      "updatedAt": "2026-01-15T17:36:08.082Z"
+    }
+  ]
+}

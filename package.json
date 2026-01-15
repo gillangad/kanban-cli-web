@@ -1,0 +1,27 @@
+{
+  "name": "kanban",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "kanban": "./src/cli/index.ts"
+  },
+  "scripts": {
+    "cli": "bun run ./src/cli/index.ts",
+    "web": "bun run ./src/web/server.ts",
+    "dev": "bun run ./src/cli/index.ts init",
+    "init": "bun run ./src/cli/index.ts init",
+    "add": "bun run ./src/cli/index.ts add",
+    "list": "bun run ./src/cli/index.ts list",
+    "update": "bun run ./src/cli/index.ts update",
+    "delete": "bun run ./src/cli/index.ts delete",
+    "move": "bun run ./src/cli/index.ts move",
+    "columns": "bun run ./src/cli/index.ts columns"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
